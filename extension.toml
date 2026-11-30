@@ -4,7 +4,7 @@
 [extension]
 id = "blender"
 name = "Blender"
-version = "0.3.0"
+version = "0.3.1"
 publisher = "aurelio"
 summary = "Previews and USDZ for 3D files, and background renders that resume, with live progress per GPU."
 node = ">=0.5.0"
